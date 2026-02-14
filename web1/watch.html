@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Video - StreamHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"
+                style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fas fa-play-circle"></i>
+                <span>StreamHub</span>
+            </a>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search videos...">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">Trending</a>
+            <a href="#">Categories</a>
+            <a href="#" class="btn-login">Login</a>
+        </nav>
+    </header>
+
+    <main class="watch-container">
+        <div class="video-player-section">
+            <div class="video-wrapper">
+                <!-- Using a placeholder video for demonstration -->
+                <video controls autoplay poster="" id="mainVideoPlayer" width="100%">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                        type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-info">
+                <h1 id="videoTitle">Loading...</h1>
+                <div class="video-stats">
+                    <span id="videoViews"></span> • <span id="videoDate"></span>
+                </div>
+                <div class="video-actions">
+                    <button><i class="fas fa-thumbs-up"></i> Like</button>
+                    <button><i class="fas fa-thumbs-down"></i> Dislike</button>
+                    <button><i class="fas fa-share"></i> Share</button>
+                    <button><i class="fas fa-plus"></i> Save</button>
+                </div>
+                <div class="video-description">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua.</p>
+                </div>
+            </div>
+        </div>
+
+        <aside class="recommendations">
+            <h3>Up Next</h3>
+            <div class="recommendation-list" id="recommendationList">
+                <!-- Recommendations will be injected here -->
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
